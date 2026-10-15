@@ -7,5 +7,4 @@ Anyone can edit this page and it is automatically cleared regularly (anything yo
 [Creating an account](https://en.wikipedia.org/wiki/Special:CreateAccount) gives you access to a personal sandbox, [among other benefits](https://en.wikipedia.org/wiki/Wikipedia:Why_create_an_account%3F).
 
 Please do not place [copyrighted, offensive, illegal or libelous content](https://en.wikipedia.org/wiki/Wikipedia:Misuse_of_the_sandbox) in the sandboxes.
-
 For more info about sandboxes, see [Wikipedia:About the sandbox](https://en.wikipedia.org/wiki/Wikipedia:About_the_sandbox) and [Help:My sandbox](https://en.wikipedia.org/wiki/Help:My_sandbox). New to Wikipedia? See the [contributing to Wikipedia](https://en.wikipedia.org/wiki/Wikipedia:Contributing_to_Wikipedia) page or [our tutorial](https://en.wikipedia.org/wiki/Help:Introduction). Questions? Try [the Teahouse](https://en.wikipedia.org/wiki/Wikipedia:Teahouse)!
